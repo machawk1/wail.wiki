@@ -1,6 +1,6 @@
 # WAIL Development wiki
 
-The state of the source code, especially in regard to the assets that the WAIL user interface utilizes, is disarray. Because of this, the active development/reorganization is being done on the `osagnostic` branch. The reorganization hierarchy (for OS X) will be as-follows with the hope of squashing some long outstanding platform variances:
+The hierarchy of the repository (for macOS) will be as-follows with the hope of squashing some long-outstanding platform variances:
 
 <pre>
 /Application/
