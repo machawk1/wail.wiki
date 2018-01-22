@@ -23,7 +23,7 @@ The hierarchy of the repository (for macOS) will be as-follows with the hope of 
 -- support
 </pre>
 
-This will allow a single `icon` for WAIL in OS X but something similar should be done with Windows; however, Windows does not have this folder-is-an-app concept (via bundles), so something creative and aesthetic should be done.
+This will allow a single `icon` for WAIL in macOS but something similar should be done with Windows; however, Windows does not have this folder-is-an-app concept (via bundles), so something creative and aesthetic should be done.
 
 ## Asset Fetching
 There is also a plan to fetch the WAIL assets (e.g., Wayback, Heritrix) on first-run to provide the user the most up-to-date version. A binary will probably be needed, as we do not want to require the user to have development tools (e.g., Python, setup-tools, gcc) installed on their system. This should be facilitate by the above restructuring, as everything that needs to be fetch should reside in /bundledapps/.
