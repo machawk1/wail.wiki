@@ -1,7 +1,7 @@
 WAIL is distributed as a homebrew cask. Updates should follow a procedure after releasing a .dmg to GitHub.
 
 Edit:
-```
+```rb
 cask "wail" do
   version "0.2025.03.03"
   sha256 "db042c83e8617f9e288207fe12f10ccc8af31ac70e07d1d01953c0b95a5ca835"
