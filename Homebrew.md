@@ -23,7 +23,7 @@ end
 
 ```
 
-to correspond with the latest version number as well as calculated the sha256 value with `shasum --algorithm 256`.
+to correspond with the latest version number as well as calculated the sha256 value with `shasum --algorithm 256`, targeting the DMG.
 
 Fork https://github.com/Homebrew/homebrew-cask, modifying (repo)/Casks/wail.rb in your local working directory.
 
@@ -36,3 +36,5 @@ Add a tightly style commit description (see [here](https://github.com/Homebrew/h
 
 Reset local homebrew repo to use latest:
 `cd "$(brew --repository)"/Library/Taps/Homebrew/homebrew-cask; git checkout master`
+
+We really ought to separate out the versions via separate hashes. See [this other cask's RB](https://github.com/Homebrew/homebrew-cask/blob/f3a0cd145092ef405fe0ad8487f61caeeea6b616/Casks/z/zed.rb) for an example and [#592](https://github.com/machawk1/wail/issues/592) for a justification.
